@@ -1,0 +1,209 @@
+[11:29:48.528] server                STOCK random: coffee=37 tea=45 croissant=27
+[11:29:48.530] server                LISTEN on port 5558, 40 workers (logical processors: 20)
+[11:29:48.776] 127.0.0.1:51383       CONNECT
+[11:29:48.792] 127.0.0.1:51383       DISCONNECT: connection reset by peer (error 10054)
+[11:29:48.793] 127.0.0.1:51384       CONNECT
+[11:29:48.794] 127.0.0.1:51384       ROLE provider
+[11:29:48.795] 127.0.0.1:51384       DELIVERY croissant=40 -> stock coffee=37 tea=45 croissant=67
+[11:29:48.797] 127.0.0.1:51385       CONNECT
+[11:29:48.811] 127.0.0.1:51386       CONNECT
+[11:29:48.812] 127.0.0.1:51387       CONNECT
+[11:29:48.813] 127.0.0.1:51388       CONNECT
+[11:29:48.813] 127.0.0.1:51389       CONNECT
+[11:29:48.814] 127.0.0.1:51390       CONNECT
+[11:29:48.814] 127.0.0.1:51391       CONNECT
+[11:29:48.814] 127.0.0.1:51392       CONNECT
+[11:29:48.815] 127.0.0.1:51393       CONNECT
+[11:29:48.816] 127.0.0.1:51394       CONNECT
+[11:29:48.818] 127.0.0.1:51395       CONNECT
+[11:29:48.819] 127.0.0.1:51396       CONNECT
+[11:29:48.819] 127.0.0.1:51397       CONNECT
+[11:29:48.819] 127.0.0.1:51398       CONNECT
+[11:29:48.820] 127.0.0.1:51399       CONNECT
+[11:29:48.820] 127.0.0.1:51400       CONNECT
+[11:29:48.820] 127.0.0.1:51401       CONNECT
+[11:29:48.821] 127.0.0.1:51402       CONNECT
+[11:29:48.822] 127.0.0.1:51403       CONNECT
+[11:29:48.823] 127.0.0.1:51404       CONNECT
+[11:29:48.823] 127.0.0.1:51405       CONNECT
+[11:29:48.824] 127.0.0.1:51406       CONNECT
+[11:29:48.824] 127.0.0.1:51407       CONNECT
+[11:29:48.825] 127.0.0.1:51408       CONNECT
+[11:29:48.825] 127.0.0.1:51409       CONNECT
+[11:29:48.826] 127.0.0.1:51410       CONNECT
+[11:29:48.826] 127.0.0.1:51411       CONNECT
+[11:29:48.826] 127.0.0.1:51412       CONNECT
+[11:29:48.827] 127.0.0.1:51413       CONNECT
+[11:29:48.835] 127.0.0.1:51414       CONNECT
+[11:29:48.835] 127.0.0.1:51415       CONNECT
+[11:29:48.836] 127.0.0.1:51416       CONNECT
+[11:29:48.837] 127.0.0.1:51417       CONNECT
+[11:29:48.837] 127.0.0.1:51418       CONNECT
+[11:29:48.837] 127.0.0.1:51419       CONNECT
+[11:29:48.838] 127.0.0.1:51420       CONNECT
+[11:29:48.838] 127.0.0.1:51421       CONNECT
+[11:29:48.838] 127.0.0.1:51422       CONNECT
+[11:29:48.839] 127.0.0.1:51423       CONNECT
+[11:29:48.839] 127.0.0.1:51424       CONNECT
+[11:29:48.848] 127.0.0.1:51385       ORDER ACCEPTED order=1 croissant=1 time=2s, in queue: 1
+[11:29:48.848] 127.0.0.1:51386       ORDER ACCEPTED order=2 croissant=1 time=2s, in queue: 2
+[11:29:48.848] 127.0.0.1:51385       PREPARING order=1 by worker 6 (2s), still in queue: 1
+[11:29:48.848] 127.0.0.1:51388       ORDER ACCEPTED order=3 croissant=1 time=2s, in queue: 2
+[11:29:48.848] 127.0.0.1:51386       PREPARING order=2 by worker 8 (2s), still in queue: 1
+[11:29:48.848] 127.0.0.1:51388       PREPARING order=3 by worker 1 (2s), still in queue: 0
+[11:29:48.848] 127.0.0.1:51391       ORDER ACCEPTED order=4 croissant=1 time=2s, in queue: 1
+[11:29:48.848] 127.0.0.1:51392       ORDER ACCEPTED order=5 croissant=1 time=2s, in queue: 2
+[11:29:48.848] 127.0.0.1:51391       PREPARING order=4 by worker 3 (2s), still in queue: 1
+[11:29:48.848] 127.0.0.1:51392       PREPARING order=5 by worker 9 (2s), still in queue: 0
+[11:29:48.848] 127.0.0.1:51412       ORDER ACCEPTED order=6 croissant=1 time=2s, in queue: 1
+[11:29:48.848] 127.0.0.1:51416       ORDER ACCEPTED order=7 croissant=1 time=2s, in queue: 2
+[11:29:48.848] 127.0.0.1:51412       PREPARING order=6 by worker 5 (2s), still in queue: 1
+[11:29:48.848] 127.0.0.1:51416       PREPARING order=7 by worker 4 (2s), still in queue: 0
+[11:29:48.848] 127.0.0.1:51417       ORDER ACCEPTED order=9 croissant=1 time=2s, in queue: 1
+[11:29:48.848] 127.0.0.1:51413       ORDER ACCEPTED order=8 croissant=1 time=2s, in queue: 2
+[11:29:48.849] 127.0.0.1:51417       PREPARING order=9 by worker 2 (2s), still in queue: 1
+[11:29:48.849] 127.0.0.1:51422       ORDER ACCEPTED order=11 croissant=1 time=2s, in queue: 2
+[11:29:48.849] 127.0.0.1:51415       ORDER ACCEPTED order=10 croissant=1 time=2s, in queue: 3
+[11:29:48.849] 127.0.0.1:51413       PREPARING order=8 by worker 11 (2s), still in queue: 2
+[11:29:48.849] 127.0.0.1:51422       PREPARING order=11 by worker 10 (2s), still in queue: 1
+[11:29:48.849] 127.0.0.1:51424       ORDER ACCEPTED order=12 croissant=1 time=2s, in queue: 2
+[11:29:48.849] 127.0.0.1:51398       ORDER ACCEPTED order=13 croissant=1 time=2s, in queue: 3
+[11:29:48.849] 127.0.0.1:51415       PREPARING order=10 by worker 12 (2s), still in queue: 2
+[11:29:48.849] 127.0.0.1:51390       ORDER ACCEPTED order=14 croissant=1 time=2s, in queue: 3
+[11:29:48.849] 127.0.0.1:51396       ORDER ACCEPTED order=15 croissant=1 time=2s, in queue: 4
+[11:29:48.849] 127.0.0.1:51424       PREPARING order=12 by worker 18 (2s), still in queue: 3
+[11:29:48.849] 127.0.0.1:51408       ORDER ACCEPTED order=20 croissant=1 time=2s, in queue: 4
+[11:29:48.849] 127.0.0.1:51398       PREPARING order=13 by worker 15 (2s), still in queue: 3
+[11:29:48.849] 127.0.0.1:51390       PREPARING order=14 by worker 14 (2s), still in queue: 2
+[11:29:48.849] 127.0.0.1:51401       ORDER ACCEPTED order=16 croissant=1 time=2s, in queue: 3
+[11:29:48.849] 127.0.0.1:51396       PREPARING order=15 by worker 19 (2s), still in queue: 2
+[11:29:48.849] 127.0.0.1:51402       ORDER ACCEPTED order=19 croissant=1 time=2s, in queue: 3
+[11:29:48.849] 127.0.0.1:51395       ORDER ACCEPTED order=24 croissant=1 time=2s, in queue: 4
+[11:29:48.849] 127.0.0.1:51407       ORDER ACCEPTED order=17 croissant=1 time=2s, in queue: 5
+[11:29:48.849] 127.0.0.1:51408       PREPARING order=20 by worker 20 (2s), still in queue: 4
+[11:29:48.849] 127.0.0.1:51414       ORDER ACCEPTED order=21 croissant=1 time=2s, in queue: 5
+[11:29:48.849] 127.0.0.1:51401       PREPARING order=16 by worker 17 (2s), still in queue: 4
+[11:29:48.849] 127.0.0.1:51405       ORDER ACCEPTED order=26 croissant=1 time=2s, in queue: 5
+[11:29:48.849] 127.0.0.1:51393       ORDER ACCEPTED order=23 croissant=1 time=2s, in queue: 6
+[11:29:48.849] 127.0.0.1:51397       ORDER ACCEPTED order=18 croissant=1 time=2s, in queue: 7
+[11:29:48.849] 127.0.0.1:51402       PREPARING order=19 by worker 16 (2s), still in queue: 6
+[11:29:48.849] 127.0.0.1:51395       PREPARING order=24 by worker 21 (2s), still in queue: 5
+[11:29:48.849] 127.0.0.1:51409       ORDER ACCEPTED order=25 croissant=1 time=2s, in queue: 6
+[11:29:48.850] 127.0.0.1:51420       ORDER ACCEPTED order=27 croissant=1 time=2s, in queue: 7
+[11:29:48.850] 127.0.0.1:51407       PREPARING order=17 by worker 31 (2s), still in queue: 6
+[11:29:48.850] 127.0.0.1:51414       PREPARING order=21 by worker 13 (2s), still in queue: 5
+[11:29:48.850] 127.0.0.1:51419       ORDER ACCEPTED order=30 croissant=1 time=2s, in queue: 6
+[11:29:48.850] 127.0.0.1:51405       PREPARING order=26 by worker 24 (2s), still in queue: 5
+[11:29:48.850] 127.0.0.1:51393       PREPARING order=23 by worker 30 (2s), still in queue: 4
+[11:29:48.850] 127.0.0.1:51397       PREPARING order=18 by worker 22 (2s), still in queue: 3
+[11:29:48.850] 127.0.0.1:51409       PREPARING order=25 by worker 26 (2s), still in queue: 2
+[11:29:48.850] 127.0.0.1:51404       ORDER ACCEPTED order=28 croissant=1 time=2s, in queue: 3
+[11:29:48.850] 127.0.0.1:51420       PREPARING order=27 by worker 29 (2s), still in queue: 2
+[11:29:48.850] 127.0.0.1:51418       ORDER ACCEPTED order=22 croissant=1 time=2s, in queue: 3
+[11:29:48.850] 127.0.0.1:51419       PREPARING order=30 by worker 25 (2s), still in queue: 2
+[11:29:48.850] 127.0.0.1:51404       PREPARING order=28 by worker 28 (2s), still in queue: 1
+[11:29:48.850] 127.0.0.1:51423       ORDER ACCEPTED order=31 croissant=1 time=2s, in queue: 2
+[11:29:48.850] 127.0.0.1:51418       PREPARING order=22 by worker 27 (2s), still in queue: 1
+[11:29:48.850] 127.0.0.1:51394       ORDER ACCEPTED order=29 croissant=1 time=2s, in queue: 2
+[11:29:48.850] 127.0.0.1:51423       PREPARING order=31 by worker 23 (2s), still in queue: 1
+[11:29:48.850] 127.0.0.1:51406       ORDER ACCEPTED order=33 croissant=1 time=2s, in queue: 2
+[11:29:48.850] 127.0.0.1:51389       ORDER ACCEPTED order=34 croissant=1 time=2s, in queue: 3
+[11:29:48.850] 127.0.0.1:51387       ORDER ACCEPTED order=32 croissant=1 time=2s, in queue: 4
+[11:29:48.850] 127.0.0.1:51399       ORDER ACCEPTED order=36 croissant=1 time=2s, in queue: 5
+[11:29:48.850] 127.0.0.1:51400       ORDER ACCEPTED order=35 croissant=1 time=2s, in queue: 6
+[11:29:48.850] 127.0.0.1:51394       PREPARING order=29 by worker 37 (2s), still in queue: 5
+[11:29:48.850] 127.0.0.1:51406       PREPARING order=33 by worker 38 (2s), still in queue: 4
+[11:29:48.850] 127.0.0.1:51389       PREPARING order=34 by worker 34 (2s), still in queue: 3
+[11:29:48.850] 127.0.0.1:51387       PREPARING order=32 by worker 35 (2s), still in queue: 2
+[11:29:48.850] 127.0.0.1:51399       PREPARING order=36 by worker 33 (2s), still in queue: 1
+[11:29:48.850] 127.0.0.1:51400       PREPARING order=35 by worker 36 (2s), still in queue: 0
+[11:29:48.850] 127.0.0.1:51410       ORDER ACCEPTED order=37 croissant=1 time=2s, in queue: 1
+[11:29:48.850] 127.0.0.1:51410       PREPARING order=37 by worker 39 (2s), still in queue: 0
+[11:29:48.850] 127.0.0.1:51411       ORDER ACCEPTED order=38 croissant=1 time=2s, in queue: 1
+[11:29:48.850] 127.0.0.1:51411       PREPARING order=38 by worker 40 (2s), still in queue: 0
+[11:29:48.850] 127.0.0.1:51403       ORDER ACCEPTED order=39 croissant=1 time=2s, in queue: 1
+[11:29:48.850] 127.0.0.1:51403       PREPARING order=39 by worker 32 (2s), still in queue: 0
+[11:29:48.851] 127.0.0.1:51421       ORDER ACCEPTED order=40 croissant=1 time=2s, in queue: 1
+[11:29:48.851] 127.0.0.1:51421       PREPARING order=40 by worker 7 (2s), still in queue: 0
+[11:29:50.852] 127.0.0.1:51413       READY order=8 by worker 11
+[11:29:50.852] 127.0.0.1:51422       READY order=11 by worker 10
+[11:29:50.852] 127.0.0.1:51391       READY order=4 by worker 3
+[11:29:50.852] 127.0.0.1:51386       READY order=2 by worker 8
+[11:29:50.852] 127.0.0.1:51385       READY order=1 by worker 6
+[11:29:50.852] 127.0.0.1:51392       READY order=5 by worker 9
+[11:29:50.852] 127.0.0.1:51412       READY order=6 by worker 5
+[11:29:50.852] 127.0.0.1:51388       READY order=3 by worker 1
+[11:29:50.852] 127.0.0.1:51416       READY order=7 by worker 4
+[11:29:50.852] 127.0.0.1:51417       READY order=9 by worker 2
+[11:29:50.869] 127.0.0.1:51421       READY order=40 by worker 7
+[11:29:50.869] 127.0.0.1:51399       READY order=36 by worker 33
+[11:29:50.869] 127.0.0.1:51411       READY order=38 by worker 40
+[11:29:50.869] 127.0.0.1:51390       READY order=14 by worker 14
+[11:29:50.869] 127.0.0.1:51396       READY order=15 by worker 19
+[11:29:50.869] 127.0.0.1:51414       READY order=21 by worker 13
+[11:29:50.869] 127.0.0.1:51389       READY order=34 by worker 34
+[11:29:50.869] 127.0.0.1:51423       READY order=31 by worker 23
+[11:29:50.869] 127.0.0.1:51418       READY order=22 by worker 27
+[11:29:50.869] 127.0.0.1:51403       READY order=39 by worker 32
+[11:29:50.869] 127.0.0.1:51406       READY order=33 by worker 38
+[11:29:50.869] 127.0.0.1:51420       READY order=27 by worker 29
+[11:29:50.869] 127.0.0.1:51394       READY order=29 by worker 37
+[11:29:50.869] 127.0.0.1:51415       READY order=10 by worker 12
+[11:29:50.869] 127.0.0.1:51400       READY order=35 by worker 36
+[11:29:50.869] 127.0.0.1:51410       READY order=37 by worker 39
+[11:29:50.869] 127.0.0.1:51393       READY order=23 by worker 30
+[11:29:50.869] 127.0.0.1:51419       READY order=30 by worker 25
+[11:29:50.869] 127.0.0.1:51407       READY order=17 by worker 31
+[11:29:50.869] 127.0.0.1:51408       READY order=20 by worker 20
+[11:29:50.869] 127.0.0.1:51395       READY order=24 by worker 21
+[11:29:50.869] 127.0.0.1:51409       READY order=25 by worker 26
+[11:29:50.869] 127.0.0.1:51424       READY order=12 by worker 18
+[11:29:50.869] 127.0.0.1:51401       READY order=16 by worker 17
+[11:29:50.869] 127.0.0.1:51405       READY order=26 by worker 24
+[11:29:50.869] 127.0.0.1:51402       READY order=19 by worker 16
+[11:29:50.869] 127.0.0.1:51397       READY order=18 by worker 22
+[11:29:50.869] 127.0.0.1:51387       READY order=32 by worker 35
+[11:29:50.869] 127.0.0.1:51404       READY order=28 by worker 28
+[11:29:50.869] 127.0.0.1:51398       READY order=13 by worker 15
+[11:29:50.887] 127.0.0.1:51385       DISCONNECT: connection closed by the client
+[11:29:50.887] 127.0.0.1:51386       DISCONNECT: connection closed by the client
+[11:29:50.887] 127.0.0.1:51388       DISCONNECT: connection closed by the client
+[11:29:50.887] 127.0.0.1:51387       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51389       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51390       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51391       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51392       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51393       DISCONNECT: connection closed by the client
+[11:29:50.888] 127.0.0.1:51394       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51395       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51396       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51397       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51398       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51400       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51399       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51401       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51402       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51403       DISCONNECT: connection closed by the client
+[11:29:50.889] 127.0.0.1:51404       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51405       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51406       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51407       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51408       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51409       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51410       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51411       DISCONNECT: connection closed by the client
+[11:29:50.890] 127.0.0.1:51412       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51413       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51414       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51415       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51416       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51417       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51418       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51419       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51420       DISCONNECT: connection closed by the client
+[11:29:50.891] 127.0.0.1:51421       DISCONNECT: connection closed by the client
+[11:29:50.892] 127.0.0.1:51422       DISCONNECT: connection closed by the client
+[11:29:50.892] 127.0.0.1:51423       DISCONNECT: connection closed by the client
+[11:29:50.892] 127.0.0.1:51424       DISCONNECT: connection closed by the client
+[11:29:50.892] 127.0.0.1:51384       PROVIDER GONE, the shop goes on with the stock it has
+[11:29:50.892] 127.0.0.1:51384       DISCONNECT: connection closed by the client

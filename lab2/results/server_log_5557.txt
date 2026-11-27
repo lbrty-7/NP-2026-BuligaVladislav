@@ -1,0 +1,7 @@
+[11:29:35.357] server                STOCK loaded from C:\Users\drnco\Desktop\LABURI 2026\PR\lab2\results\stock.txt: coffee=19 tea=42 croissant=46
+[11:29:35.359] server                LISTEN on port 5557, 20 workers (logical processors: 20)
+[11:29:35.604] 127.0.0.1:49876       CONNECT
+[11:29:35.627] 127.0.0.1:49876       DISCONNECT: connection reset by peer (error 10054)
+[11:29:35.628] 127.0.0.1:49877       CONNECT
+[11:29:35.629] 127.0.0.1:49877       MENU
+[11:29:35.629] 127.0.0.1:49877       DISCONNECT: connection closed by the client

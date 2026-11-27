@@ -1,0 +1,1041 @@
+[11:29:04.570] server                STOCK random: coffee=40 tea=17 croissant=33
+[11:29:04.571] server                LISTEN on port 5555, 20 workers (logical processors: 20)
+[11:29:04.826] 127.0.0.1:49741       CONNECT
+[11:29:04.826] 127.0.0.1:49741       DISCONNECT: connection reset by peer (error 10053)
+[11:29:04.826] 127.0.0.1:49742       CONNECT
+[11:29:04.827] 127.0.0.1:49742       ROLE provider
+[11:29:04.827] 127.0.0.1:49742       DELIVERY coffee=5 tea=5 croissant=5 -> stock coffee=45 tea=22 croissant=38
+[11:29:04.827] 127.0.0.1:49742       ROLE client
+[11:29:04.827] 127.0.0.1:49742       MENU
+[11:29:04.827] 127.0.0.1:49742       ORDER ACCEPTED order=1 coffee=1 tea=1 croissant=2 time=11s, in queue: 1
+[11:29:04.827] 127.0.0.1:49742       PREPARING order=1 by worker 1 (11s), still in queue: 0
+[11:29:04.827] 127.0.0.1:49742       MENU
+[11:29:15.848] 127.0.0.1:49742       ORDER REFUSED coffee=45: coffee left=44
+[11:29:15.848] 127.0.0.1:49742       ERROR unknown product 'pizza' (products: coffee, tea, croissant)
+[11:29:15.848] 127.0.0.1:49742       ERROR quantity '0' for coffee is not a positive number
+[11:29:15.848] 127.0.0.1:49742       ERROR quantity '-2' for coffee is not a positive number
+[11:29:15.848] 127.0.0.1:49742       ERROR quantity 'abc' for coffee is not a positive number
+[11:29:15.848] 127.0.0.1:49742       ERROR quantity '1.5' for tea is not a positive number
+[11:29:15.848] 127.0.0.1:49742       MENU
+[11:29:15.849] 127.0.0.1:49742       DISCONNECT: connection closed by the client
+[11:29:15.849] 127.0.0.1:49742       READY order=1 by worker 1
+[11:29:15.849] 127.0.0.1:49744       CONNECT
+[11:29:16.450] 127.0.0.1:49744       MENU
+[11:29:16.450] 127.0.0.1:49744       MENU
+[11:29:16.450] 127.0.0.1:49744       MENU
+[11:29:16.554] 127.0.0.1:49744       MENU
+[11:29:16.574] 127.0.0.1:49744       DISCONNECT: connection closed by the client
+[11:29:16.575] 127.0.0.1:49745       CONNECT
+[11:29:16.575] 127.0.0.1:49745       ROLE provider
+[11:29:16.575] 127.0.0.1:49745       DELIVERY croissant=30 -> stock coffee=44 tea=21 croissant=66
+[11:29:16.575] 127.0.0.1:49746       CONNECT
+[11:29:16.576] 127.0.0.1:49747       CONNECT
+[11:29:16.576] 127.0.0.1:49748       CONNECT
+[11:29:16.577] 127.0.0.1:49749       CONNECT
+[11:29:16.577] 127.0.0.1:49750       CONNECT
+[11:29:16.577] 127.0.0.1:49751       CONNECT
+[11:29:16.578] 127.0.0.1:49752       CONNECT
+[11:29:16.578] 127.0.0.1:49753       CONNECT
+[11:29:16.578] 127.0.0.1:49754       CONNECT
+[11:29:16.579] 127.0.0.1:49755       CONNECT
+[11:29:16.579] 127.0.0.1:49756       CONNECT
+[11:29:16.579] 127.0.0.1:49757       CONNECT
+[11:29:16.580] 127.0.0.1:49758       CONNECT
+[11:29:16.580] 127.0.0.1:49759       CONNECT
+[11:29:16.580] 127.0.0.1:49760       CONNECT
+[11:29:16.580] 127.0.0.1:49761       CONNECT
+[11:29:16.581] 127.0.0.1:49762       CONNECT
+[11:29:16.581] 127.0.0.1:49763       CONNECT
+[11:29:16.581] 127.0.0.1:49764       CONNECT
+[11:29:16.582] 127.0.0.1:49765       CONNECT
+[11:29:16.582] 127.0.0.1:49766       CONNECT
+[11:29:16.582] 127.0.0.1:49767       CONNECT
+[11:29:16.582] 127.0.0.1:49768       CONNECT
+[11:29:16.583] 127.0.0.1:49769       CONNECT
+[11:29:16.583] 127.0.0.1:49770       CONNECT
+[11:29:16.583] 127.0.0.1:49771       CONNECT
+[11:29:16.584] 127.0.0.1:49772       CONNECT
+[11:29:16.584] 127.0.0.1:49773       CONNECT
+[11:29:16.585] 127.0.0.1:49774       CONNECT
+[11:29:16.585] 127.0.0.1:49775       CONNECT
+[11:29:16.592] 127.0.0.1:49746       ORDER ACCEPTED order=2 croissant=1 time=2s, in queue: 1
+[11:29:16.593] 127.0.0.1:49748       ORDER ACCEPTED order=3 croissant=1 time=2s, in queue: 2
+[11:29:16.593] 127.0.0.1:49747       ORDER ACCEPTED order=4 croissant=1 time=2s, in queue: 3
+[11:29:16.593] 127.0.0.1:49749       ORDER ACCEPTED order=5 croissant=1 time=2s, in queue: 4
+[11:29:16.593] 127.0.0.1:49754       ORDER ACCEPTED order=7 croissant=1 time=2s, in queue: 5
+[11:29:16.593] 127.0.0.1:49751       ORDER ACCEPTED order=6 croissant=1 time=2s, in queue: 6
+[11:29:16.593] 127.0.0.1:49746       PREPARING order=2 by worker 2 (2s), still in queue: 5
+[11:29:16.593] 127.0.0.1:49775       ORDER ACCEPTED order=10 croissant=1 time=2s, in queue: 6
+[11:29:16.593] 127.0.0.1:49748       PREPARING order=3 by worker 3 (2s), still in queue: 5
+[11:29:16.593] 127.0.0.1:49763       ORDER ACCEPTED order=8 croissant=1 time=2s, in queue: 6
+[11:29:16.593] 127.0.0.1:49747       PREPARING order=4 by worker 6 (2s), still in queue: 5
+[11:29:16.593] 127.0.0.1:49749       PREPARING order=5 by worker 4 (2s), still in queue: 4
+[11:29:16.593] 127.0.0.1:49769       ORDER ACCEPTED order=13 croissant=1 time=2s, in queue: 5
+[11:29:16.593] 127.0.0.1:49754       PREPARING order=7 by worker 7 (2s), still in queue: 4
+[11:29:16.593] 127.0.0.1:49755       ORDER ACCEPTED order=11 croissant=1 time=2s, in queue: 5
+[11:29:16.593] 127.0.0.1:49751       PREPARING order=6 by worker 10 (2s), still in queue: 4
+[11:29:16.593] 127.0.0.1:49775       PREPARING order=10 by worker 5 (2s), still in queue: 3
+[11:29:16.594] 127.0.0.1:49762       ORDER ACCEPTED order=12 croissant=1 time=2s, in queue: 4
+[11:29:16.594] 127.0.0.1:49764       ORDER ACCEPTED order=20 croissant=1 time=2s, in queue: 5
+[11:29:16.594] 127.0.0.1:49768       ORDER ACCEPTED order=22 croissant=1 time=2s, in queue: 6
+[11:29:16.594] 127.0.0.1:49763       PREPARING order=8 by worker 12 (2s), still in queue: 5
+[11:29:16.594] 127.0.0.1:49757       ORDER ACCEPTED order=15 croissant=1 time=2s, in queue: 6
+[11:29:16.594] 127.0.0.1:49759       ORDER ACCEPTED order=16 croissant=1 time=2s, in queue: 7
+[11:29:16.594] 127.0.0.1:49760       ORDER ACCEPTED order=17 croissant=1 time=2s, in queue: 8
+[11:29:16.594] 127.0.0.1:49769       PREPARING order=13 by worker 14 (2s), still in queue: 7
+[11:29:16.594] 127.0.0.1:49766       ORDER ACCEPTED order=24 croissant=1 time=2s, in queue: 8
+[11:29:16.594] 127.0.0.1:49755       PREPARING order=11 by worker 16 (2s), still in queue: 7
+[11:29:16.594] 127.0.0.1:49753       ORDER ACCEPTED order=25 croissant=1 time=2s, in queue: 8
+[11:29:16.594] 127.0.0.1:49762       PREPARING order=12 by worker 11 (2s), still in queue: 7
+[11:29:16.594] 127.0.0.1:49758       ORDER ACCEPTED order=18 croissant=1 time=2s, in queue: 8
+[11:29:16.594] 127.0.0.1:49765       ORDER ACCEPTED order=19 croissant=1 time=2s, in queue: 9
+[11:29:16.594] 127.0.0.1:49767       ORDER ACCEPTED order=21 croissant=1 time=2s, in queue: 10
+[11:29:16.594] 127.0.0.1:49756       ORDER ACCEPTED order=28 croissant=1 time=2s, in queue: 11
+[11:29:16.594] 127.0.0.1:49773       ORDER ACCEPTED order=29 croissant=1 time=2s, in queue: 12
+[11:29:16.594] 127.0.0.1:49750       ORDER ACCEPTED order=9 croissant=1 time=2s, in queue: 13
+[11:29:16.594] 127.0.0.1:49764       PREPARING order=20 by worker 9 (2s), still in queue: 12
+[11:29:16.595] 127.0.0.1:49770       ORDER ACCEPTED order=14 croissant=1 time=2s, in queue: 13
+[11:29:16.595] 127.0.0.1:49752       ORDER ACCEPTED order=30 croissant=1 time=2s, in queue: 14
+[11:29:16.595] 127.0.0.1:49768       PREPARING order=22 by worker 13 (2s), still in queue: 13
+[11:29:16.595] 127.0.0.1:49757       PREPARING order=15 by worker 15 (2s), still in queue: 12
+[11:29:16.595] 127.0.0.1:49761       ORDER ACCEPTED order=23 croissant=1 time=2s, in queue: 13
+[11:29:16.595] 127.0.0.1:49771       ORDER ACCEPTED order=26 croissant=1 time=2s, in queue: 14
+[11:29:16.595] 127.0.0.1:49759       PREPARING order=16 by worker 17 (2s), still in queue: 13
+[11:29:16.595] 127.0.0.1:49772       ORDER ACCEPTED order=27 croissant=1 time=2s, in queue: 14
+[11:29:16.595] 127.0.0.1:49774       ORDER ACCEPTED order=31 croissant=1 time=2s, in queue: 15
+[11:29:16.595] 127.0.0.1:49760       PREPARING order=17 by worker 18 (2s), still in queue: 14
+[11:29:16.595] 127.0.0.1:49766       PREPARING order=24 by worker 19 (2s), still in queue: 13
+[11:29:16.595] 127.0.0.1:49753       PREPARING order=25 by worker 20 (2s), still in queue: 12
+[11:29:16.595] 127.0.0.1:49758       PREPARING order=18 by worker 8 (2s), still in queue: 11
+[11:29:16.595] 127.0.0.1:49765       PREPARING order=19 by worker 1 (2s), still in queue: 10
+[11:29:18.600] 127.0.0.1:49764       READY order=20 by worker 9
+[11:29:18.600] 127.0.0.1:49767       PREPARING order=21 by worker 9 (2s), still in queue: 9
+[11:29:18.600] 127.0.0.1:49768       READY order=22 by worker 13
+[11:29:18.600] 127.0.0.1:49756       PREPARING order=28 by worker 13 (2s), still in queue: 8
+[11:29:18.600] 127.0.0.1:49757       READY order=15 by worker 15
+[11:29:18.600] 127.0.0.1:49773       PREPARING order=29 by worker 15 (2s), still in queue: 7
+[11:29:18.600] 127.0.0.1:49759       READY order=16 by worker 17
+[11:29:18.600] 127.0.0.1:49750       PREPARING order=9 by worker 17 (2s), still in queue: 6
+[11:29:18.600] 127.0.0.1:49760       READY order=17 by worker 18
+[11:29:18.600] 127.0.0.1:49770       PREPARING order=14 by worker 18 (2s), still in queue: 5
+[11:29:18.600] 127.0.0.1:49766       READY order=24 by worker 19
+[11:29:18.600] 127.0.0.1:49752       PREPARING order=30 by worker 19 (2s), still in queue: 4
+[11:29:18.600] 127.0.0.1:49753       READY order=25 by worker 20
+[11:29:18.600] 127.0.0.1:49761       PREPARING order=23 by worker 20 (2s), still in queue: 3
+[11:29:18.600] 127.0.0.1:49758       READY order=18 by worker 8
+[11:29:18.600] 127.0.0.1:49771       PREPARING order=26 by worker 8 (2s), still in queue: 2
+[11:29:18.600] 127.0.0.1:49765       READY order=19 by worker 1
+[11:29:18.600] 127.0.0.1:49772       PREPARING order=27 by worker 1 (2s), still in queue: 1
+[11:29:18.600] 127.0.0.1:49775       READY order=10 by worker 5
+[11:29:18.600] 127.0.0.1:49774       PREPARING order=31 by worker 5 (2s), still in queue: 0
+[11:29:18.600] 127.0.0.1:49763       READY order=8 by worker 12
+[11:29:18.600] 127.0.0.1:49769       READY order=13 by worker 14
+[11:29:18.600] 127.0.0.1:49755       READY order=11 by worker 16
+[11:29:18.600] 127.0.0.1:49762       READY order=12 by worker 11
+[11:29:18.600] 127.0.0.1:49746       READY order=2 by worker 2
+[11:29:18.600] 127.0.0.1:49748       READY order=3 by worker 3
+[11:29:18.600] 127.0.0.1:49747       READY order=4 by worker 6
+[11:29:18.600] 127.0.0.1:49749       READY order=5 by worker 4
+[11:29:18.600] 127.0.0.1:49754       READY order=7 by worker 7
+[11:29:18.600] 127.0.0.1:49751       READY order=6 by worker 10
+[11:29:20.623] 127.0.0.1:49767       READY order=21 by worker 9
+[11:29:20.623] 127.0.0.1:49756       READY order=28 by worker 13
+[11:29:20.623] 127.0.0.1:49773       READY order=29 by worker 15
+[11:29:20.623] 127.0.0.1:49750       READY order=9 by worker 17
+[11:29:20.624] 127.0.0.1:49752       READY order=30 by worker 19
+[11:29:20.624] 127.0.0.1:49770       READY order=14 by worker 18
+[11:29:20.624] 127.0.0.1:49771       READY order=26 by worker 8
+[11:29:20.624] 127.0.0.1:49761       READY order=23 by worker 20
+[11:29:20.624] 127.0.0.1:49772       READY order=27 by worker 1
+[11:29:20.625] 127.0.0.1:49774       READY order=31 by worker 5
+[11:29:20.625] 127.0.0.1:49746       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49747       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49748       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49749       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49750       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49751       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49752       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49754       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49756       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49755       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49757       DISCONNECT: connection closed by the client
+[11:29:20.625] 127.0.0.1:49753       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49759       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49758       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49761       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49760       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49764       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49763       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49765       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49762       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49766       DISCONNECT: connection closed by the client
+[11:29:20.626] 127.0.0.1:49767       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49768       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49769       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49770       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49771       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49772       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49773       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49774       DISCONNECT: connection closed by the client
+[11:29:20.627] 127.0.0.1:49775       DISCONNECT: connection closed by the client
+[11:29:20.628] 127.0.0.1:49777       CONNECT
+[11:29:20.629] 127.0.0.1:49777       ORDER ACCEPTED order=32 croissant=1 time=2s, in queue: 1
+[11:29:20.629] 127.0.0.1:49777       PREPARING order=32 by worker 12 (2s), still in queue: 0
+[11:29:20.629] 127.0.0.1:49777       MENU
+[11:29:20.629] 127.0.0.1:49777       ORDER ACCEPTED order=33 croissant=1 time=2s, in queue: 1
+[11:29:20.629] 127.0.0.1:49777       PREPARING order=33 by worker 14 (2s), still in queue: 0
+[11:29:22.639] 127.0.0.1:49777       READY order=32 by worker 12
+[11:29:22.640] 127.0.0.1:49777       DISCONNECT: connection closed by the client
+[11:29:22.640] 127.0.0.1:49745       MENU
+[11:29:22.641] 127.0.0.1:49777       READY order=33 by worker 14
+[11:29:22.641] 127.0.0.1:49778       CONNECT
+[11:29:22.641] 127.0.0.1:49745       MENU
+[11:29:22.642] 127.0.0.1:49778       ORDER ACCEPTED order=34 croissant=33 time=66s, in queue: 1
+[11:29:22.642] 127.0.0.1:49778       PREPARING order=34 by worker 16 (66s), still in queue: 0
+[11:29:22.642] 127.0.0.1:49745       ALERT sent to the provider: croissant=1
+[11:29:22.642] 127.0.0.1:49779       CONNECT
+[11:29:22.642] 127.0.0.1:49780       CONNECT
+[11:29:22.643] 127.0.0.1:49781       CONNECT
+[11:29:22.644] 127.0.0.1:49782       CONNECT
+[11:29:22.644] 127.0.0.1:49783       CONNECT
+[11:29:22.645] 127.0.0.1:49784       CONNECT
+[11:29:22.645] 127.0.0.1:49785       CONNECT
+[11:29:22.646] 127.0.0.1:49786       CONNECT
+[11:29:22.646] 127.0.0.1:49787       CONNECT
+[11:29:22.647] 127.0.0.1:49788       CONNECT
+[11:29:22.647] 127.0.0.1:49789       CONNECT
+[11:29:22.650] 127.0.0.1:49779       ORDER ACCEPTED order=35 croissant=1 time=2s, in queue: 1
+[11:29:22.650] 127.0.0.1:49780       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.650] 127.0.0.1:49785       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.650] 127.0.0.1:49779       PREPARING order=35 by worker 11 (2s), still in queue: 0
+[11:29:22.651] 127.0.0.1:49786       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49787       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49788       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49781       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49784       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49782       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.651] 127.0.0.1:49783       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.652] 127.0.0.1:49789       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.652] 127.0.0.1:49745       MENU
+[11:29:22.652] 127.0.0.1:49779       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49781       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49785       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49788       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49745       MENU
+[11:29:22.652] 127.0.0.1:49783       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49787       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49786       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49789       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49780       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49778       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49784       DISCONNECT: connection closed by the client
+[11:29:22.652] 127.0.0.1:49778       CANCELLED order=34 while worker 16 was preparing it; products back to stock: croissant=33
+[11:29:22.652] 127.0.0.1:49779       CANCELLED order=35 while worker 11 was preparing it; products back to stock: croissant=1
+[11:29:22.652] 127.0.0.1:49782       DISCONNECT: connection closed by the client
+[11:29:22.703] 127.0.0.1:49745       MENU
+[11:29:22.703] 127.0.0.1:49745       MENU
+[11:29:22.704] 127.0.0.1:49790       CONNECT
+[11:29:22.704] 127.0.0.1:49745       MENU
+[11:29:22.705] 127.0.0.1:49790       ORDER ACCEPTED order=36 croissant=33 time=66s, in queue: 1
+[11:29:22.705] 127.0.0.1:49790       PREPARING order=36 by worker 2 (66s), still in queue: 0
+[11:29:22.705] 127.0.0.1:49745       ALERT sent to the provider: croissant=1
+[11:29:22.705] 127.0.0.1:49791       CONNECT
+[11:29:22.705] 127.0.0.1:49792       CONNECT
+[11:29:22.706] 127.0.0.1:49793       CONNECT
+[11:29:22.707] 127.0.0.1:49794       CONNECT
+[11:29:22.707] 127.0.0.1:49795       CONNECT
+[11:29:22.708] 127.0.0.1:49796       CONNECT
+[11:29:22.708] 127.0.0.1:49797       CONNECT
+[11:29:22.709] 127.0.0.1:49798       CONNECT
+[11:29:22.709] 127.0.0.1:49799       CONNECT
+[11:29:22.710] 127.0.0.1:49800       CONNECT
+[11:29:22.710] 127.0.0.1:49801       CONNECT
+[11:29:22.713] 127.0.0.1:49791       ORDER ACCEPTED order=37 croissant=1 time=2s, in queue: 1
+[11:29:22.713] 127.0.0.1:49792       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.713] 127.0.0.1:49791       PREPARING order=37 by worker 3 (2s), still in queue: 0
+[11:29:22.713] 127.0.0.1:49793       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.713] 127.0.0.1:49794       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.713] 127.0.0.1:49797       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49798       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49799       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49800       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49795       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49801       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49796       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.714] 127.0.0.1:49745       MENU
+[11:29:22.715] 127.0.0.1:49791       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49792       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49793       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49794       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49795       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49796       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49797       DISCONNECT: connection closed by the client
+[11:29:22.715] 127.0.0.1:49791       CANCELLED order=37 while worker 3 was preparing it; products back to stock: croissant=1
+[11:29:22.716] 127.0.0.1:49798       DISCONNECT: connection closed by the client
+[11:29:22.716] 127.0.0.1:49799       DISCONNECT: connection closed by the client
+[11:29:22.716] 127.0.0.1:49800       DISCONNECT: connection closed by the client
+[11:29:22.716] 127.0.0.1:49801       DISCONNECT: connection closed by the client
+[11:29:22.716] 127.0.0.1:49790       DISCONNECT: connection closed by the client
+[11:29:22.716] 127.0.0.1:49745       MENU
+[11:29:22.716] 127.0.0.1:49790       CANCELLED order=36 while worker 2 was preparing it; products back to stock: croissant=33
+[11:29:22.767] 127.0.0.1:49745       MENU
+[11:29:22.767] 127.0.0.1:49745       MENU
+[11:29:22.768] 127.0.0.1:49802       CONNECT
+[11:29:22.768] 127.0.0.1:49802       ORDER ACCEPTED order=38 croissant=32 time=64s, in queue: 1
+[11:29:22.768] 127.0.0.1:49745       ALERT sent to the provider: croissant=2
+[11:29:22.768] 127.0.0.1:49802       PREPARING order=38 by worker 6 (64s), still in queue: 0
+[11:29:22.768] 127.0.0.1:49745       MENU
+[11:29:22.768] 127.0.0.1:49803       CONNECT
+[11:29:22.769] 127.0.0.1:49804       CONNECT
+[11:29:22.769] 127.0.0.1:49805       CONNECT
+[11:29:22.769] 127.0.0.1:49806       CONNECT
+[11:29:22.769] 127.0.0.1:49807       CONNECT
+[11:29:22.770] 127.0.0.1:49808       CONNECT
+[11:29:22.770] 127.0.0.1:49809       CONNECT
+[11:29:22.770] 127.0.0.1:49810       CONNECT
+[11:29:22.772] 127.0.0.1:49811       CONNECT
+[11:29:22.772] 127.0.0.1:49812       CONNECT
+[11:29:22.772] 127.0.0.1:49813       CONNECT
+[11:29:22.773] 127.0.0.1:49814       CONNECT
+[11:29:22.774] 127.0.0.1:49814       ORDER ACCEPTED order=39 croissant=1 time=2s, in queue: 1
+[11:29:22.774] 127.0.0.1:49803       ORDER ACCEPTED order=40 croissant=1 time=2s, in queue: 2
+[11:29:22.774] 127.0.0.1:49805       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.774] 127.0.0.1:49806       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.774] 127.0.0.1:49804       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.774] 127.0.0.1:49807       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.774] 127.0.0.1:49814       PREPARING order=39 by worker 4 (2s), still in queue: 1
+[11:29:22.774] 127.0.0.1:49803       PREPARING order=40 by worker 7 (2s), still in queue: 0
+[11:29:22.775] 127.0.0.1:49809       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.775] 127.0.0.1:49811       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.775] 127.0.0.1:49812       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.775] 127.0.0.1:49813       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.775] 127.0.0.1:49808       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.775] 127.0.0.1:49810       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.776] 127.0.0.1:49745       MENU
+[11:29:22.776] 127.0.0.1:49803       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49804       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49807       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49809       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49810       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49813       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49805       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49812       DISCONNECT: connection closed by the client
+[11:29:22.777] 127.0.0.1:49814       CANCELLED order=39 while worker 4 was preparing it; products back to stock: croissant=1
+[11:29:22.777] 127.0.0.1:49745       MENU
+[11:29:22.777] 127.0.0.1:49802       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49808       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49811       DISCONNECT: connection closed by the client
+[11:29:22.776] 127.0.0.1:49806       DISCONNECT: connection closed by the client
+[11:29:22.777] 127.0.0.1:49803       CANCELLED order=40 while worker 7 was preparing it; products back to stock: croissant=1
+[11:29:22.776] 127.0.0.1:49814       DISCONNECT: connection closed by the client
+[11:29:22.777] 127.0.0.1:49802       CANCELLED order=38 while worker 6 was preparing it; products back to stock: croissant=32
+[11:29:22.828] 127.0.0.1:49745       MENU
+[11:29:22.828] 127.0.0.1:49745       MENU
+[11:29:22.829] 127.0.0.1:49815       CONNECT
+[11:29:22.829] 127.0.0.1:49815       ORDER ACCEPTED order=41 croissant=31 time=62s, in queue: 1
+[11:29:22.829] 127.0.0.1:49745       ALERT sent to the provider: croissant=3
+[11:29:22.830] 127.0.0.1:49745       MENU
+[11:29:22.830] 127.0.0.1:49815       PREPARING order=41 by worker 10 (62s), still in queue: 0
+[11:29:22.830] 127.0.0.1:49816       CONNECT
+[11:29:22.831] 127.0.0.1:49817       CONNECT
+[11:29:22.831] 127.0.0.1:49818       CONNECT
+[11:29:22.832] 127.0.0.1:49819       CONNECT
+[11:29:22.833] 127.0.0.1:49820       CONNECT
+[11:29:22.833] 127.0.0.1:49821       CONNECT
+[11:29:22.834] 127.0.0.1:49822       CONNECT
+[11:29:22.835] 127.0.0.1:49823       CONNECT
+[11:29:22.835] 127.0.0.1:49824       CONNECT
+[11:29:22.836] 127.0.0.1:49825       CONNECT
+[11:29:22.836] 127.0.0.1:49826       CONNECT
+[11:29:22.837] 127.0.0.1:49827       CONNECT
+[11:29:22.838] 127.0.0.1:49828       CONNECT
+[11:29:22.841] 127.0.0.1:49816       ORDER ACCEPTED order=42 croissant=1 time=2s, in queue: 1
+[11:29:22.841] 127.0.0.1:49818       ORDER ACCEPTED order=43 croissant=1 time=2s, in queue: 2
+[11:29:22.841] 127.0.0.1:49817       ORDER ACCEPTED order=44 croissant=1 time=2s, in queue: 3
+[11:29:22.841] 127.0.0.1:49816       PREPARING order=42 by worker 9 (2s), still in queue: 2
+[11:29:22.841] 127.0.0.1:49818       PREPARING order=43 by worker 13 (2s), still in queue: 1
+[11:29:22.841] 127.0.0.1:49817       PREPARING order=44 by worker 15 (2s), still in queue: 0
+[11:29:22.841] 127.0.0.1:49819       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.841] 127.0.0.1:49821       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49822       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49823       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49826       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49827       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49820       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49824       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49828       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.842] 127.0.0.1:49825       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.843] 127.0.0.1:49745       MENU
+[11:29:22.843] 127.0.0.1:49816       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49817       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49818       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49819       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49821       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49820       DISCONNECT: connection closed by the client
+[11:29:22.843] 127.0.0.1:49817       CANCELLED order=44 while worker 15 was preparing it; products back to stock: croissant=1
+[11:29:22.843] 127.0.0.1:49818       CANCELLED order=43 while worker 13 was preparing it; products back to stock: croissant=1
+[11:29:22.843] 127.0.0.1:49822       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49823       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49824       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49825       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49816       CANCELLED order=42 while worker 9 was preparing it; products back to stock: croissant=1
+[11:29:22.844] 127.0.0.1:49826       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49827       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49828       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49815       DISCONNECT: connection closed by the client
+[11:29:22.844] 127.0.0.1:49745       MENU
+[11:29:22.844] 127.0.0.1:49815       CANCELLED order=41 while worker 10 was preparing it; products back to stock: croissant=31
+[11:29:22.895] 127.0.0.1:49745       MENU
+[11:29:22.895] 127.0.0.1:49745       MENU
+[11:29:22.896] 127.0.0.1:49829       CONNECT
+[11:29:22.896] 127.0.0.1:49829       ORDER ACCEPTED order=45 croissant=29 time=58s, in queue: 1
+[11:29:22.896] 127.0.0.1:49829       PREPARING order=45 by worker 17 (58s), still in queue: 0
+[11:29:22.896] 127.0.0.1:49745       MENU
+[11:29:22.896] 127.0.0.1:49830       CONNECT
+[11:29:22.897] 127.0.0.1:49831       CONNECT
+[11:29:22.897] 127.0.0.1:49832       CONNECT
+[11:29:22.898] 127.0.0.1:49833       CONNECT
+[11:29:22.898] 127.0.0.1:49834       CONNECT
+[11:29:22.899] 127.0.0.1:49835       CONNECT
+[11:29:22.900] 127.0.0.1:49836       CONNECT
+[11:29:22.900] 127.0.0.1:49837       CONNECT
+[11:29:22.901] 127.0.0.1:49838       CONNECT
+[11:29:22.902] 127.0.0.1:49839       CONNECT
+[11:29:22.902] 127.0.0.1:49840       CONNECT
+[11:29:22.903] 127.0.0.1:49841       CONNECT
+[11:29:22.904] 127.0.0.1:49842       CONNECT
+[11:29:22.904] 127.0.0.1:49843       CONNECT
+[11:29:22.905] 127.0.0.1:49844       CONNECT
+[11:29:22.908] 127.0.0.1:49830       ORDER ACCEPTED order=46 croissant=1 time=2s, in queue: 1
+[11:29:22.908] 127.0.0.1:49745       ALERT sent to the provider: croissant=4
+[11:29:22.908] 127.0.0.1:49832       ORDER ACCEPTED order=47 croissant=1 time=2s, in queue: 2
+[11:29:22.909] 127.0.0.1:49831       ORDER ACCEPTED order=48 croissant=1 time=2s, in queue: 3
+[11:29:22.909] 127.0.0.1:49830       PREPARING order=46 by worker 19 (2s), still in queue: 2
+[11:29:22.909] 127.0.0.1:49833       ORDER ACCEPTED order=49 croissant=1 time=2s, in queue: 3
+[11:29:22.909] 127.0.0.1:49836       ORDER ACCEPTED order=50 croissant=1 time=2s, in queue: 4
+[11:29:22.909] 127.0.0.1:49837       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.909] 127.0.0.1:49832       PREPARING order=47 by worker 18 (2s), still in queue: 3
+[11:29:22.909] 127.0.0.1:49842       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.909] 127.0.0.1:49838       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.909] 127.0.0.1:49831       PREPARING order=48 by worker 8 (2s), still in queue: 2
+[11:29:22.909] 127.0.0.1:49833       PREPARING order=49 by worker 20 (2s), still in queue: 1
+[11:29:22.909] 127.0.0.1:49836       PREPARING order=50 by worker 1 (2s), still in queue: 0
+[11:29:22.909] 127.0.0.1:49834       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.910] 127.0.0.1:49841       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.910] 127.0.0.1:49843       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.910] 127.0.0.1:49835       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.911] 127.0.0.1:49839       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.911] 127.0.0.1:49840       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.911] 127.0.0.1:49844       ORDER REFUSED croissant=1: croissant left=0
+[11:29:22.911] 127.0.0.1:49745       MENU
+[11:29:22.911] 127.0.0.1:49830       DISCONNECT: connection closed by the client
+[11:29:22.912] 127.0.0.1:49831       DISCONNECT: connection closed by the client
+[11:29:22.912] 127.0.0.1:49832       DISCONNECT: connection closed by the client
+[11:29:22.912] 127.0.0.1:49833       DISCONNECT: connection closed by the client
+[11:29:22.912] 127.0.0.1:49834       DISCONNECT: connection closed by the client
+[11:29:22.912] 127.0.0.1:49835       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49745       MENU
+[11:29:22.913] 127.0.0.1:49833       CANCELLED order=49 while worker 20 was preparing it; products back to stock: croissant=1
+[11:29:22.913] 127.0.0.1:49831       CANCELLED order=48 while worker 8 was preparing it; products back to stock: croissant=1
+[11:29:22.913] 127.0.0.1:49832       CANCELLED order=47 while worker 18 was preparing it; products back to stock: croissant=1
+[11:29:22.913] 127.0.0.1:49830       CANCELLED order=46 while worker 19 was preparing it; products back to stock: croissant=1
+[11:29:22.913] 127.0.0.1:49836       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49837       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49838       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49839       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49840       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49841       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49842       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49843       DISCONNECT: connection closed by the client
+[11:29:22.913] 127.0.0.1:49844       DISCONNECT: connection closed by the client
+[11:29:22.914] 127.0.0.1:49829       DISCONNECT: connection closed by the client
+[11:29:22.914] 127.0.0.1:49829       CANCELLED order=45 while worker 17 was preparing it; products back to stock: croissant=29
+[11:29:22.914] 127.0.0.1:49836       CANCELLED order=50 while worker 1 was preparing it; products back to stock: croissant=1
+[11:29:22.964] 127.0.0.1:49745       MENU
+[11:29:22.965] 127.0.0.1:49745       PROVIDER GONE, the shop goes on with the stock it has
+[11:29:22.965] 127.0.0.1:49745       DISCONNECT: connection closed by the client
+[11:29:22.965] 127.0.0.1:49845       CONNECT
+[11:29:22.966] 127.0.0.1:49845       ERROR only the provider can deliver
+[11:29:22.966] 127.0.0.1:49846       CONNECT
+[11:29:22.967] 127.0.0.1:49846       ROLE provider
+[11:29:22.967] 127.0.0.1:49847       CONNECT
+[11:29:22.967] 127.0.0.1:49846       MENU
+[11:29:22.967] 127.0.0.1:49846       DELIVERY coffee=20 croissant=10 -> stock coffee=64 tea=21 croissant=44
+[11:29:22.967] 127.0.0.1:49846       MENU
+[11:29:22.967] 127.0.0.1:49845       ORDER ACCEPTED order=51 tea=16 time=48s, in queue: 1
+[11:29:22.968] 127.0.0.1:49845       ORDER ACCEPTED order=52 tea=2 time=6s, in queue: 2
+[11:29:22.968] 127.0.0.1:49847       ERROR another provider is already connected
+[11:29:22.968] 127.0.0.1:49846       ALERT sent to the provider: tea=3
+[11:29:22.968] 127.0.0.1:49846       DELIVERY tea=30 -> stock coffee=64 tea=33 croissant=44
+[11:29:22.968] 127.0.0.1:49847       DISCONNECT: connection closed by the client
+[11:29:22.968] 127.0.0.1:49845       PREPARING order=51 by worker 5 (48s), still in queue: 1
+[11:29:22.968] 127.0.0.1:49845       PREPARING order=52 by worker 12 (6s), still in queue: 0
+[11:29:22.968] 127.0.0.1:49846       MENU
+[11:29:22.968] 127.0.0.1:49846       PROVIDER GONE, the shop goes on with the stock it has
+[11:29:22.968] 127.0.0.1:49846       DISCONNECT: connection closed by the client
+[11:29:23.169] 127.0.0.1:49845       MENU
+[11:29:23.169] 127.0.0.1:49845       ORDER ACCEPTED order=53 coffee=62 time=248s, in queue: 1
+[11:29:23.169] server                ALERT coffee=2: no provider connected, it gets the alert when it connects
+[11:29:23.169] 127.0.0.1:49845       PREPARING order=53 by worker 14 (248s), still in queue: 0
+[11:29:23.169] 127.0.0.1:49848       CONNECT
+[11:29:23.169] 127.0.0.1:49848       ROLE provider
+[11:29:23.170] 127.0.0.1:49848       ALERT sent to the provider on connect: coffee=2
+[11:29:23.170] 127.0.0.1:49845       DISCONNECT: connection closed by the client
+[11:29:23.170] 127.0.0.1:49845       CANCELLED order=53 while worker 14 was preparing it; products back to stock: coffee=62
+[11:29:23.170] 127.0.0.1:49845       CANCELLED order=52 while worker 12 was preparing it; products back to stock: tea=2
+[11:29:23.170] 127.0.0.1:49845       CANCELLED order=51 while worker 5 was preparing it; products back to stock: tea=16
+[11:29:23.170] 127.0.0.1:49848       DELIVERY coffee=40 -> stock coffee=42 tea=33 croissant=44
+[11:29:23.470] 127.0.0.1:49848       MENU
+[11:29:23.471] 127.0.0.1:49849       CONNECT
+[11:29:23.471] 127.0.0.1:49850       CONNECT
+[11:29:23.472] 127.0.0.1:49851       CONNECT
+[11:29:23.472] 127.0.0.1:49852       CONNECT
+[11:29:23.473] 127.0.0.1:49853       CONNECT
+[11:29:23.473] 127.0.0.1:49854       CONNECT
+[11:29:23.473] 127.0.0.1:49855       CONNECT
+[11:29:23.474] 127.0.0.1:49856       CONNECT
+[11:29:23.475] 127.0.0.1:49856       ORDER ACCEPTED order=55 croissant=1 time=2s, in queue: 1
+[11:29:23.475] 127.0.0.1:49849       ORDER ACCEPTED order=56 croissant=1 time=2s, in queue: 2
+[11:29:23.476] 127.0.0.1:49854       ORDER ACCEPTED order=57 croissant=1 time=2s, in queue: 3
+[11:29:23.476] 127.0.0.1:49855       ORDER ACCEPTED order=54 croissant=1 time=2s, in queue: 4
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=58 croissant=1 time=2s, in queue: 5
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=59 croissant=1 time=2s, in queue: 6
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=60 croissant=1 time=2s, in queue: 7
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=61 croissant=1 time=2s, in queue: 8
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=62 croissant=1 time=2s, in queue: 9
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=63 croissant=1 time=2s, in queue: 10
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=64 croissant=1 time=2s, in queue: 11
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=65 croissant=1 time=2s, in queue: 12
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=66 croissant=1 time=2s, in queue: 13
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=67 croissant=1 time=2s, in queue: 14
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=68 croissant=1 time=2s, in queue: 15
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=69 croissant=1 time=2s, in queue: 16
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=70 croissant=1 time=2s, in queue: 17
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=71 croissant=1 time=2s, in queue: 18
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=72 croissant=1 time=2s, in queue: 19
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=73 croissant=1 time=2s, in queue: 20
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=74 croissant=1 time=2s, in queue: 21
+[11:29:23.476] 127.0.0.1:49850       ORDER ACCEPTED order=75 croissant=1 time=2s, in queue: 22
+[11:29:23.476] 127.0.0.1:49856       ORDER ACCEPTED order=76 croissant=1 time=2s, in queue: 23
+[11:29:23.477] 127.0.0.1:49850       ORDER ACCEPTED order=77 croissant=1 time=2s, in queue: 24
+[11:29:23.477] 127.0.0.1:49856       ORDER ACCEPTED order=78 croissant=1 time=2s, in queue: 25
+[11:29:23.477] 127.0.0.1:49850       ORDER ACCEPTED order=79 croissant=1 time=2s, in queue: 26
+[11:29:23.477] 127.0.0.1:49856       ORDER ACCEPTED order=80 croissant=1 time=2s, in queue: 27
+[11:29:23.477] 127.0.0.1:49850       ORDER ACCEPTED order=81 croissant=1 time=2s, in queue: 28
+[11:29:23.477] 127.0.0.1:49856       ORDER ACCEPTED order=82 croissant=1 time=2s, in queue: 29
+[11:29:23.477] 127.0.0.1:49850       ORDER ACCEPTED order=83 croissant=1 time=2s, in queue: 30
+[11:29:23.477] 127.0.0.1:49856       ORDER ACCEPTED order=84 croissant=1 time=2s, in queue: 31
+[11:29:23.477] 127.0.0.1:49850       ORDER ACCEPTED order=85 croissant=1 time=2s, in queue: 32
+[11:29:23.477] 127.0.0.1:49856       ORDER ACCEPTED order=86 croissant=1 time=2s, in queue: 33
+[11:29:23.477] 127.0.0.1:49854       ORDER ACCEPTED order=87 croissant=1 time=2s, in queue: 34
+[11:29:23.477] 127.0.0.1:49849       ORDER ACCEPTED order=88 croissant=1 time=2s, in queue: 35
+[11:29:23.477] 127.0.0.1:49854       ORDER ACCEPTED order=89 croissant=1 time=2s, in queue: 36
+[11:29:23.477] 127.0.0.1:49856       PREPARING order=55 by worker 3 (2s), still in queue: 35
+[11:29:23.477] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=9
+[11:29:23.477] 127.0.0.1:49853       ORDER ACCEPTED order=90 croissant=1 time=2s, in queue: 36
+[11:29:23.477] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=9
+[11:29:23.477] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=10
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=11
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=11
+[11:29:23.477] 127.0.0.1:49849       PREPARING order=56 by worker 2 (2s), still in queue: 35
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=12
+[11:29:23.478] 127.0.0.1:49854       PREPARING order=57 by worker 16 (2s), still in queue: 34
+[11:29:23.478] 127.0.0.1:49854       ORDER ACCEPTED order=92 croissant=1 time=2s, in queue: 35
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=11
+[11:29:23.478] 127.0.0.1:49855       PREPARING order=54 by worker 4 (2s), still in queue: 34
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=12
+[11:29:23.478] 127.0.0.1:49850       PREPARING order=58 by worker 7 (2s), still in queue: 33
+[11:29:23.478] 127.0.0.1:49850       PREPARING order=59 by worker 6 (2s), still in queue: 32
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=11
+[11:29:23.478] 127.0.0.1:49856       PREPARING order=60 by worker 13 (2s), still in queue: 31
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=12
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=13
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=14
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=15
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=16
+[11:29:23.478] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=17
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=18
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=19
+[11:29:23.479] 127.0.0.1:49850       PREPARING order=61 by worker 9 (2s), still in queue: 30
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=20
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=21
+[11:29:23.479] 127.0.0.1:49855       ORDER ACCEPTED order=96 croissant=1 time=2s, in queue: 31
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=21
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=22
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=23
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=24
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=25
+[11:29:23.479] 127.0.0.1:49849       ORDER ACCEPTED order=97 croissant=1 time=2s, in queue: 32
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=25
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=26
+[11:29:23.479] 127.0.0.1:49856       PREPARING order=62 by worker 10 (2s), still in queue: 31
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=27
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=28
+[11:29:23.479] 127.0.0.1:49855       ORDER ACCEPTED order=98 croissant=1 time=2s, in queue: 32
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=28
+[11:29:23.479] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.480] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.480] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=31
+[11:29:23.480] 127.0.0.1:49849       ORDER ACCEPTED order=99 croissant=1 time=2s, in queue: 33
+[11:29:23.480] 127.0.0.1:49850       PREPARING order=63 by worker 8 (2s), still in queue: 32
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=101 croissant=1 time=2s, in queue: 33
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=102 croissant=1 time=2s, in queue: 34
+[11:29:23.480] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=103 croissant=1 time=2s, in queue: 35
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=104 croissant=1 time=2s, in queue: 36
+[11:29:23.480] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=28
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=105 croissant=1 time=2s, in queue: 37
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=106 croissant=1 time=2s, in queue: 38
+[11:29:23.480] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=26
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=107 croissant=1 time=2s, in queue: 39
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=108 croissant=1 time=2s, in queue: 40
+[11:29:23.480] 127.0.0.1:49855       ORDER ACCEPTED order=109 croissant=1 time=2s, in queue: 41
+[11:29:23.480] 127.0.0.1:49856       PREPARING order=64 by worker 20 (2s), still in queue: 40
+[11:29:23.480] 127.0.0.1:49850       PREPARING order=65 by worker 18 (2s), still in queue: 39
+[11:29:23.481] 127.0.0.1:49856       PREPARING order=66 by worker 19 (2s), still in queue: 38
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=23
+[11:29:23.481] 127.0.0.1:49850       PREPARING order=67 by worker 17 (2s), still in queue: 37
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=24
+[11:29:23.481] 127.0.0.1:49856       PREPARING order=68 by worker 1 (2s), still in queue: 36
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=25
+[11:29:23.481] 127.0.0.1:49850       PREPARING order=69 by worker 14 (2s), still in queue: 35
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=26
+[11:29:23.481] 127.0.0.1:49856       PREPARING order=70 by worker 12 (2s), still in queue: 34
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=27
+[11:29:23.481] 127.0.0.1:49850       PREPARING order=71 by worker 5 (2s), still in queue: 33
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=28
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=91 croissant=1 time=2s, in queue: 34
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=111 croissant=1 time=2s, in queue: 35
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=112 croissant=1 time=2s, in queue: 36
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=113 croissant=1 time=2s, in queue: 37
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=114 croissant=1 time=2s, in queue: 38
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=115 croissant=1 time=2s, in queue: 39
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.481] 127.0.0.1:49851       ORDER ACCEPTED order=116 croissant=1 time=2s, in queue: 40
+[11:29:23.481] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=117 croissant=1 time=2s, in queue: 41
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=118 croissant=1 time=2s, in queue: 42
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=119 croissant=1 time=2s, in queue: 43
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=120 croissant=1 time=2s, in queue: 44
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=121 croissant=1 time=2s, in queue: 45
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=122 croissant=1 time=2s, in queue: 46
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=123 croissant=1 time=2s, in queue: 47
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49851       ORDER ACCEPTED order=124 croissant=1 time=2s, in queue: 48
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.482] 127.0.0.1:49856       PREPARING order=72 by worker 11 (2s), still in queue: 47
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.482] 127.0.0.1:49852       ORDER ACCEPTED order=93 croissant=1 time=2s, in queue: 48
+[11:29:23.482] 127.0.0.1:49852       ORDER ACCEPTED order=125 croissant=1 time=2s, in queue: 49
+[11:29:23.482] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=31
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=31
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=126 croissant=1 time=2s, in queue: 50
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=127 croissant=1 time=2s, in queue: 51
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=128 croissant=1 time=2s, in queue: 52
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=129 croissant=1 time=2s, in queue: 53
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=130 croissant=1 time=2s, in queue: 54
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=131 croissant=1 time=2s, in queue: 55
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=132 croissant=1 time=2s, in queue: 56
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=133 croissant=1 time=2s, in queue: 57
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=134 croissant=1 time=2s, in queue: 58
+[11:29:23.483] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.483] 127.0.0.1:49852       ORDER ACCEPTED order=135 croissant=1 time=2s, in queue: 59
+[11:29:23.483] 127.0.0.1:49850       PREPARING order=73 by worker 15 (2s), still in queue: 58
+[11:29:23.483] 127.0.0.1:49854       ORDER ACCEPTED order=95 croissant=1 time=2s, in queue: 59
+[11:29:23.483] 127.0.0.1:49849       ORDER ACCEPTED order=100 croissant=1 time=2s, in queue: 60
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=138 croissant=1 time=2s, in queue: 61
+[11:29:23.484] 127.0.0.1:49853       ORDER ACCEPTED order=94 croissant=1 time=2s, in queue: 62
+[11:29:23.484] 127.0.0.1:49853       ORDER ACCEPTED order=139 croissant=1 time=2s, in queue: 63
+[11:29:23.484] 127.0.0.1:49854       ORDER ACCEPTED order=137 croissant=1 time=2s, in queue: 64
+[11:29:23.484] 127.0.0.1:49853       ORDER ACCEPTED order=141 croissant=1 time=2s, in queue: 65
+[11:29:23.484] 127.0.0.1:49855       ORDER ACCEPTED order=110 croissant=1 time=2s, in queue: 66
+[11:29:23.484] 127.0.0.1:49855       ORDER ACCEPTED order=143 croissant=1 time=2s, in queue: 67
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=140 croissant=1 time=2s, in queue: 68
+[11:29:23.484] 127.0.0.1:49852       ORDER ACCEPTED order=136 croissant=1 time=2s, in queue: 69
+[11:29:23.484] 127.0.0.1:49852       ORDER ACCEPTED order=145 croissant=1 time=2s, in queue: 70
+[11:29:23.484] 127.0.0.1:49854       ORDER ACCEPTED order=142 croissant=1 time=2s, in queue: 71
+[11:29:23.484] 127.0.0.1:49854       ORDER ACCEPTED order=147 croissant=1 time=2s, in queue: 72
+[11:29:23.484] 127.0.0.1:49855       ORDER ACCEPTED order=148 croissant=1 time=2s, in queue: 73
+[11:29:23.484] 127.0.0.1:49853       ORDER ACCEPTED order=146 croissant=1 time=2s, in queue: 74
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=144 croissant=1 time=2s, in queue: 75
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=149 croissant=1 time=2s, in queue: 76
+[11:29:23.484] 127.0.0.1:49852       ORDER ACCEPTED order=150 croissant=1 time=2s, in queue: 77
+[11:29:23.484] 127.0.0.1:49854       ORDER ACCEPTED order=151 croissant=1 time=2s, in queue: 78
+[11:29:23.484] 127.0.0.1:49853       ORDER ACCEPTED order=152 croissant=1 time=2s, in queue: 79
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=153 croissant=1 time=2s, in queue: 80
+[11:29:23.484] 127.0.0.1:49854       ORDER ACCEPTED order=154 croissant=1 time=2s, in queue: 81
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=155 croissant=1 time=2s, in queue: 82
+[11:29:23.484] 127.0.0.1:49849       ORDER ACCEPTED order=156 croissant=1 time=2s, in queue: 83
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=157 croissant=1 time=2s, in queue: 84
+[11:29:23.485] 127.0.0.1:49854       ORDER ACCEPTED order=158 croissant=1 time=2s, in queue: 85
+[11:29:23.485] 127.0.0.1:49849       ORDER ACCEPTED order=159 croissant=1 time=2s, in queue: 86
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=160 croissant=1 time=2s, in queue: 87
+[11:29:23.485] 127.0.0.1:49848       ALERT sent to the provider: croissant=4
+[11:29:23.485] 127.0.0.1:49854       ORDER ACCEPTED order=161 croissant=1 time=2s, in queue: 88
+[11:29:23.485] 127.0.0.1:49854       ORDER ACCEPTED order=163 croissant=1 time=2s, in queue: 89
+[11:29:23.485] 127.0.0.1:49849       ORDER ACCEPTED order=162 croissant=1 time=2s, in queue: 90
+[11:29:23.485] 127.0.0.1:49849       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=164 croissant=1 time=2s, in queue: 91
+[11:29:23.485] 127.0.0.1:49854       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.485] 127.0.0.1:49853       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.485] 127.0.0.1:49854       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.485] 127.0.0.1:49853       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=165 croissant=1 time=2s, in queue: 92
+[11:29:23.485] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=1
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=166 croissant=1 time=2s, in queue: 93
+[11:29:23.485] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=1
+[11:29:23.485] 127.0.0.1:49853       ORDER ACCEPTED order=167 croissant=1 time=2s, in queue: 94
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=1
+[11:29:23.486] 127.0.0.1:49853       ORDER REFUSED croissant=1: croissant left=0
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=1
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=2
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=3
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=4
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=5
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=6
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=7
+[11:29:23.486] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=8
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=9
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=10
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=11
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=12
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=13
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=14
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=15
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=16
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=17
+[11:29:23.487] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=18
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=19
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=20
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=21
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=22
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=23
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=24
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=25
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=26
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=27
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=28
+[11:29:23.488] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=29
+[11:29:23.489] 127.0.0.1:49848       DELIVERY croissant=1 -> stock coffee=104 tea=51 croissant=30
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=88 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=97 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=99 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=100 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=138 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=140 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=144 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=149 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=153 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=155 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=156 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=159 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       CANCELLED order=162 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49849       DISCONNECT: connection closed by the client
+[11:29:23.489] 127.0.0.1:49850       CANCELLED order=75 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49850       CANCELLED order=77 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49850       CANCELLED order=79 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49850       CANCELLED order=81 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.489] 127.0.0.1:49850       CANCELLED order=83 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49850       CANCELLED order=85 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49850       DISCONNECT: connection closed by the client
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=91 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=111 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=112 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=113 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=114 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=115 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=116 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=117 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=118 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=119 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=120 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=121 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=122 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=123 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       CANCELLED order=124 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49851       DISCONNECT: connection closed by the client
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=93 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=125 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=126 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=127 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=128 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=129 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=130 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=131 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=132 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=133 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=134 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=135 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=136 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=145 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       CANCELLED order=150 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49852       DISCONNECT: connection closed by the client
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=90 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=94 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=139 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=141 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=146 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=152 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=157 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=160 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=164 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.490] 127.0.0.1:49853       CANCELLED order=165 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49853       CANCELLED order=166 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49853       CANCELLED order=167 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49853       DISCONNECT: connection closed by the client
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=87 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=89 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=92 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=95 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=137 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=142 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=147 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=151 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=154 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=158 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=161 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       CANCELLED order=163 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49854       DISCONNECT: connection closed by the client
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=96 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=98 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=101 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=102 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=103 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=104 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=105 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=106 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=107 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=108 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=109 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=110 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=143 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       CANCELLED order=148 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49855       DISCONNECT: connection closed by the client
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=74 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=76 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=78 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=80 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=82 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=84 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=86 (was waiting in the queue); products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       DISCONNECT: connection closed by the client
+[11:29:23.491] 127.0.0.1:49848       MENU
+[11:29:23.491] 127.0.0.1:49850       CANCELLED order=73 while worker 15 was preparing it; products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=72 while worker 11 was preparing it; products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49850       CANCELLED order=71 while worker 5 was preparing it; products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49856       CANCELLED order=70 while worker 12 was preparing it; products back to stock: croissant=1
+[11:29:23.491] 127.0.0.1:49850       CANCELLED order=69 while worker 14 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=68 while worker 1 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=67 while worker 17 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=66 while worker 19 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=65 while worker 18 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=64 while worker 20 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=63 while worker 8 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=62 while worker 10 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=61 while worker 9 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=60 while worker 13 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=59 while worker 6 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49850       CANCELLED order=58 while worker 7 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49855       CANCELLED order=54 while worker 4 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49854       CANCELLED order=57 while worker 16 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49849       CANCELLED order=56 while worker 2 was preparing it; products back to stock: croissant=1
+[11:29:23.492] 127.0.0.1:49856       CANCELLED order=55 while worker 3 was preparing it; products back to stock: croissant=1
+[11:29:23.791] 127.0.0.1:49857       CONNECT
+[11:29:23.791] 127.0.0.1:49857       MENU
+[11:29:23.792] 127.0.0.1:49858       CONNECT
+[11:29:23.792] 127.0.0.1:49858       ORDER ACCEPTED order=168 coffee=3 time=12s, in queue: 1
+[11:29:23.792] 127.0.0.1:49858       PREPARING order=168 by worker 15 (12s), still in queue: 0
+[11:29:24.792] 127.0.0.1:49857       MENU
+[11:29:24.792] 127.0.0.1:49858       DISCONNECT: connection closed by the client
+[11:29:24.793] 127.0.0.1:49858       CANCELLED order=168 while worker 15 was preparing it; products back to stock: coffee=3
+[11:29:24.843] 127.0.0.1:49857       MENU
+[11:29:24.849] 127.0.0.1:49857       MENU
+[11:29:24.851] 127.0.0.1:49859       CONNECT
+[11:29:24.851] 127.0.0.1:49857       MENU
+[11:29:24.851] 127.0.0.1:49857       MENU
+[11:29:24.851] 127.0.0.1:49859       ORDER ACCEPTED order=169 croissant=1 time=2s, in queue: 1
+[11:29:24.851] 127.0.0.1:49859       PREPARING order=169 by worker 11 (2s), still in queue: 0
+[11:29:24.851] 127.0.0.1:49859       ORDER ACCEPTED order=170 croissant=1 time=2s, in queue: 1
+[11:29:24.851] 127.0.0.1:49859       PREPARING order=170 by worker 5 (2s), still in queue: 0
+[11:29:24.851] 127.0.0.1:49859       ORDER ACCEPTED order=171 croissant=1 time=2s, in queue: 1
+[11:29:24.851] 127.0.0.1:49859       PREPARING order=171 by worker 12 (2s), still in queue: 0
+[11:29:24.851] 127.0.0.1:49859       ORDER ACCEPTED order=172 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=172 by worker 14 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=173 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=173 by worker 1 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=174 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=174 by worker 17 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=175 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=175 by worker 19 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=176 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=176 by worker 18 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=177 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=177 by worker 20 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=178 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=178 by worker 8 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=179 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=179 by worker 10 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=180 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=180 by worker 9 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=181 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=181 by worker 13 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=182 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=182 by worker 6 (2s), still in queue: 0
+[11:29:24.852] 127.0.0.1:49859       ORDER ACCEPTED order=183 croissant=1 time=2s, in queue: 1
+[11:29:24.852] 127.0.0.1:49859       PREPARING order=183 by worker 7 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=184 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       PREPARING order=184 by worker 4 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=185 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       PREPARING order=185 by worker 16 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=186 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       PREPARING order=186 by worker 2 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=187 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       PREPARING order=187 by worker 3 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=188 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       PREPARING order=188 by worker 15 (2s), still in queue: 0
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=189 croissant=1 time=2s, in queue: 1
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=190 croissant=1 time=2s, in queue: 2
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=191 croissant=1 time=2s, in queue: 3
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=192 croissant=1 time=2s, in queue: 4
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=193 croissant=1 time=2s, in queue: 5
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=194 croissant=1 time=2s, in queue: 6
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=195 croissant=1 time=2s, in queue: 7
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=196 croissant=1 time=2s, in queue: 8
+[11:29:24.853] 127.0.0.1:49859       ORDER ACCEPTED order=197 croissant=1 time=2s, in queue: 9
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=198 croissant=1 time=2s, in queue: 10
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=199 croissant=1 time=2s, in queue: 11
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=200 croissant=1 time=2s, in queue: 12
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=201 croissant=1 time=2s, in queue: 13
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=202 croissant=1 time=2s, in queue: 14
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=203 croissant=1 time=2s, in queue: 15
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=204 croissant=1 time=2s, in queue: 16
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=205 croissant=1 time=2s, in queue: 17
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=206 croissant=1 time=2s, in queue: 18
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=207 croissant=1 time=2s, in queue: 19
+[11:29:24.854] 127.0.0.1:49859       ORDER ACCEPTED order=208 croissant=1 time=2s, in queue: 20
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=189 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=190 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=191 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=192 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=193 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=194 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49857       MENU
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=195 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=196 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=197 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=198 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=199 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=200 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=201 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=202 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=203 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=204 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=205 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=206 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=207 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=208 (was waiting in the queue); products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       DISCONNECT: connection reset by peer (error 10054)
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=188 while worker 15 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=187 while worker 3 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=185 while worker 16 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=184 while worker 4 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=183 while worker 7 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=182 while worker 6 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=181 while worker 13 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=180 while worker 9 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=179 while worker 10 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=178 while worker 8 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=177 while worker 20 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=176 while worker 18 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=175 while worker 19 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=174 while worker 17 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=173 while worker 1 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=172 while worker 14 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=171 while worker 12 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=170 while worker 5 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=169 while worker 11 was preparing it; products back to stock: croissant=1
+[11:29:25.356] 127.0.0.1:49859       CANCELLED order=186 while worker 2 was preparing it; products back to stock: croissant=1
+[11:29:25.412] 127.0.0.1:49857       MENU
+[11:29:25.439] 127.0.0.1:49857       MENU
+[11:29:25.447] 127.0.0.1:49860       CONNECT
+[11:29:25.447] 127.0.0.1:49860       ORDER ACCEPTED order=209 tea=2 time=6s, in queue: 1
+[11:29:25.447] 127.0.0.1:49860       PREPARING order=209 by worker 15 (6s), still in queue: 0
+[11:29:26.457] 127.0.0.1:49860       DISCONNECT: connection reset by peer (error 10054)
+[11:29:26.457] 127.0.0.1:49860       CANCELLED order=209 while worker 15 was preparing it; products back to stock: tea=2
+[11:29:26.458] 127.0.0.1:49857       MENU
+[11:29:26.458] 127.0.0.1:49857       MENU
+[11:29:26.459] 127.0.0.1:49861       CONNECT
+[11:29:26.459] 127.0.0.1:49862       CONNECT
+[11:29:26.459] 127.0.0.1:49861       ERROR unknown command 'COFFEE'; type HELP
+[11:29:26.460] 127.0.0.1:49861       ERROR missing parameter: expected <product> <quantity> [<product> <quantity> ...]
+[11:29:26.460] 127.0.0.1:49862       MENU
+[11:29:26.460] 127.0.0.1:49861       ERROR missing quantity for coffee
+[11:29:26.460] 127.0.0.1:49862       MENU
+[11:29:26.460] 127.0.0.1:49861       ERROR quantity 'lots' for coffee is not a positive number
+[11:29:26.460] 127.0.0.1:49862       MENU
+[11:29:26.460] 127.0.0.1:49861       ERROR quantity '0' for tea is not a positive number
+[11:29:26.460] 127.0.0.1:49862       MENU
+[11:29:26.461] 127.0.0.1:49861       ERROR quantity '-1' for tea is not a positive number
+[11:29:26.461] 127.0.0.1:49862       MENU
+[11:29:26.461] 127.0.0.1:49861       ERROR quantity '99999999999999999999' for tea is not a positive number
+[11:29:26.461] 127.0.0.1:49862       MENU
+[11:29:26.461] 127.0.0.1:49861       ERROR MENU takes no parameters
+[11:29:26.462] 127.0.0.1:49862       MENU
+[11:29:26.462] 127.0.0.1:49861       ERROR unknown role 'king' (provider or client)
+[11:29:26.462] 127.0.0.1:49862       MENU
+[11:29:26.462] 127.0.0.1:49861       ERROR empty message; type HELP
+[11:29:26.462] 127.0.0.1:49862       MENU
+[11:29:26.462] 127.0.0.1:49861       ERROR message too long (max 256 bytes); ignored up to the next newline
+[11:29:26.462] 127.0.0.1:49862       MENU
+[11:29:26.463] 127.0.0.1:49861       ERROR message too long (max 256 bytes); ignored up to the next newline
+[11:29:26.463] 127.0.0.1:49862       MENU
+[11:29:26.463] 127.0.0.1:49861       ERROR invalid bytes in message (only printable ASCII text is accepted)
+[11:29:26.463] 127.0.0.1:49862       MENU
+[11:29:26.463] 127.0.0.1:49861       ERROR invalid bytes in message (only printable ASCII text is accepted)
+[11:29:26.463] 127.0.0.1:49862       MENU
+[11:29:26.463] 127.0.0.1:49861       MENU
+[11:29:26.463] 127.0.0.1:49861       DISCONNECT: connection closed by the client
+[11:29:26.463] 127.0.0.1:49848       PROVIDER GONE, the shop goes on with the stock it has
+[11:29:26.464] 127.0.0.1:49848       DISCONNECT: connection reset by peer (error 10054)
+[11:29:26.464] 127.0.0.1:49862       MENU
+[11:29:26.464] 127.0.0.1:49862       DISCONNECT: connection closed by the client
+[11:29:26.765] 127.0.0.1:49863       CONNECT
+[11:29:26.766] 127.0.0.1:49863       ORDER ACCEPTED order=210 croissant=1 time=2s, in queue: 1
+[11:29:26.766] 127.0.0.1:49863       PREPARING order=210 by worker 3 (2s), still in queue: 0
+[11:29:26.776] 127.0.0.1:49863       DISCONNECT: connection closed by the client
+[11:29:26.776] 127.0.0.1:49863       CANCELLED order=210 while worker 3 was preparing it; products back to stock: croissant=1
+[11:29:26.776] 127.0.0.1:49857       DISCONNECT: connection closed by the client
+[11:29:26.791] 127.0.0.1:49864       CONNECT
+[11:29:26.791] 127.0.0.1:49864       MENU
+[11:29:27.840] 127.0.0.1:49864       ORDER ACCEPTED order=211 croissant=1 time=2s, in queue: 1
+[11:29:27.840] 127.0.0.1:49864       PREPARING order=211 by worker 16 (2s), still in queue: 0
+[11:29:27.384] 127.0.0.1:49864       MENU
+[11:29:29.106] 127.0.0.1:49864       READY order=211 by worker 16
+[11:29:29.885] 127.0.0.1:49864       ERROR only the provider can deliver
+[11:29:30.185] 127.0.0.1:49864       DISCONNECT: client said QUIT
+[11:29:30.266] 127.0.0.1:49865       CONNECT
+[11:29:30.266] 127.0.0.1:49865       MENU
+[11:29:30.517] 127.0.0.1:49865       ORDER ACCEPTED order=212 croissant=1 time=2s, in queue: 1
+[11:29:30.517] 127.0.0.1:49865       PREPARING order=212 by worker 4 (2s), still in queue: 0
+[11:29:30.817] 127.0.0.1:49865       MENU
+[11:29:32.523] 127.0.0.1:49865       READY order=212 by worker 4
+[11:29:33.321] 127.0.0.1:49865       ERROR only the provider can deliver
+[11:29:33.622] 127.0.0.1:49865       DISCONNECT: client said QUIT

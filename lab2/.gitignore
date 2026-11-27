@@ -1,0 +1,6 @@
+coffee
+coffee.exe
+*.obj
+__pycache__/
+/stock.txt
+.DS_Store

@@ -1,0 +1,8 @@
+[11:29:33.664] server                STOCK random: coffee=16 tea=43 croissant=19
+[11:29:33.665] server                LISTEN on port 5556, 2 workers (logical processors: 20)
+[11:29:33.911] 127.0.0.1:49867       CONNECT
+[11:29:33.929] 127.0.0.1:49867       DISCONNECT: connection reset by peer (error 10054)
+[11:29:33.943] 127.0.0.1:49868       CONNECT
+[11:29:33.950] 127.0.0.1:49869       CONNECT
+[11:29:33.950] 127.0.0.1:49869       ROLE provider
+[11:29:34.180] 127.0.0.1:49870       CONNECT
